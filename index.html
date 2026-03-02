@@ -19,7 +19,7 @@
 
     <script>
         // 1. Conectarse al servidor que creamos en Node.js
-        const socket = new WebSocket('ws://localhost:8080');
+        const socket = new WebSocket("wss://localhost:8080");
 
         socket.onmessage = (event) => {
             // 2. Recibir el JSON y convertirlo a objeto JS
